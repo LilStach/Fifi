@@ -44,4 +44,5 @@ form {
 #mainpassword {
     background-color: #95d89c;
     color: #014910;
+    border: 3px solid #014910;
 }
