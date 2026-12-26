@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>ScoobyDoo</title>
+        <link rel="stylesheet" href="fifi-scoobydoo.css">
+    </head>
+    <body id="first">
+        <h3>Enter Passcode:</h3>
+        <input type="text" id="mainPassword" placeholder="xxx-xxx-xxxx">
+        <button onclick="checkp()">Submit</button>
+
+        <script>
+            let correctPassword = "335-345-7814";
+            
+            function checkp() {
+                let enteredPassword = document.getElementById("mainPassword").value;
+
+                if (enteredPassword === correctPassword) {
+                    window.location.href = "fifi-scoobydoosecret.html";
+                } else {
+                    alert("Incorrect Passcode!");
+                }
+            }
+
+            // Correct Password: 335-345-7814
+        </script>
+    </body>
+</html>
